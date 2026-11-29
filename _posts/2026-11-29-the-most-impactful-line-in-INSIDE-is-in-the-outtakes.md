@@ -11,7 +11,7 @@ When INSIDE came out, it took the internet by storm. Many of its songs became vi
 
 In fact, it's not even INSIDE I want to talk about, but the outtakes.
 
-In 2022, just as Bo's grip on our mental real estate was starting to loosen, a second special hit the internet, or kind of: the INSIDE outtakes. About a year after the special, Bo released another full hour of content featuring some cut songs and a lot of behind the scenes footage.
+In 2022, just as Bo's grip on our mental real estate was starting to loosen, a second special hit the internet, or kind of: the INSIDE outtakes. About a year after INSIDE, Bo released another full hour of content featuring some cut songs and a lot of behind the scenes footage.
 
 Earlier this year I happened to rewatch both INSIDE and the outtakes, and I've come to the conclusion they are two very different pieces of media for two very different targets. I believe that while INSIDE is aimed at the consumers – the watchers, the enjoyers, the audience –, the outtakes are aimed at the creators.
 
@@ -19,7 +19,7 @@ INSIDE itself is already a very raw and honest piece of art. Bo doesn't pull any
 
 It's because of this different focus that the outtakes ends up having one of the most (if not *the* most, at least for me) impactful quote of the entire duology, and it's one that I think is very easy to miss. Very early on, just after the [4:55](https://youtu.be/5XWEVoI40sE?t=295&si=N0k20yTpTa4jJZBC) minute mark, Bo says: 
 
-> "So, I've been filming things for like a month now, and I don't really have anything that's even kinda close to usable yet. So I just hope that I can write or film something soon that's usable or I'm gonna just stop and... play PlayStation."
+*"So, I've been filming things for like a month now, and I don't really have anything that's even kinda close to usable yet. So I just hope that I can write or film something soon that's usable or I'm gonna just stop and... play PlayStation."*
 
 He's off-camera, we just see bits of equipment and set, and we quickly cut to some more BTS. It's actually the first time he speaks if we don't count the singing. It's entirely forgettable, yet this tiny, almost throwaway piece of commentary is what my brain always returns to when I am struggling to create.
 
@@ -29,6 +29,6 @@ So, whenever I start making something and it looks like shit – because let's b
 
 But I don't give up.
 
-I remind myself that it will take time, that it will be ugly, that it will likely never look or sound or read the way I imagined it to, and that's ok. Just so long as I make something.
+I remind myself that it will take time, that it will be ugly, that it will likely never look or sound or read the way I imagined it to, and that's ok. Just so long as I get to make something.
 
 P.S. here's a [bonus link to a section of the outtakes (~1:30 mins)](https://youtu.be/5XWEVoI40sE?t=2596&si=nJFHEkMSSjuqcQW0) that is both deeply unsettling and comforting to me, and which I think is emblematic of Bo's art. If you watch any bit of it, I hope it's that one.
