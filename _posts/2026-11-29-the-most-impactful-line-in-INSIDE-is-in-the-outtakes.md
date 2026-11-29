@@ -7,7 +7,7 @@ category: musings
 
 INSIDE (2021) is the comedy special that Bo Burhnam created entirely by himself while isolating in his home during COVID, and, I believe, a piece of art that will be referenced in the future by art historians as emblematic of the effects of the pandemic on the worldwide cultural landscape. It's also as funny as it is utterly depressing.
 
-When INSIDE came out, it took the internet by storm. Many of its songs became viral snippets for TikTok videos, so many people's Spotify Wrapped got taken over by the soundtrack, and YouTube was rife with people dissecting the special, be it to praise it or condemn it. That is not the point of this musing by the way, as I genuinely don't think I could add anything that hasn't been abundantly said before by people with better film and media education than myself.
+When INSIDE came out, it took the internet by storm. Many of its songs became viral snippets for TikTok videos, so many people's Spotify Wrapped got taken over by the soundtrack, and YouTube was rife with people dissecting the special, be it to praise it or condemn it. That is not the point of this musing by the way, as while I don't think INSIDE should be free of any criticism, I genuinely don't think I could add anything that hasn't been abundantly said before by people with better critical skills than myself.
 
 In fact, it's not even INSIDE I want to talk about, but the outtakes.
 
