@@ -29,6 +29,6 @@ So, whenever I start making something and it looks like shit – because let's b
 
 But I don't give up.
 
-I remind myself that it will take time, that it will be ugly, that it will likely never look or sound or read the way I imagined it to, and that's ok. Just so long as I get to make something.
+I remind myself that it will take time, that it will be ugly, that it will likely never look or sound or read the way I imagined it would, and that's ok. Just so long as I get to make something.
 
 P.S. here's a [bonus link to a section of the outtakes (~1:30 mins)](https://youtu.be/5XWEVoI40sE?t=2596&si=nJFHEkMSSjuqcQW0) that is both deeply unsettling and comforting to me, and which I think is emblematic of Bo's art. If you watch any bit of it, I hope it's that one.
