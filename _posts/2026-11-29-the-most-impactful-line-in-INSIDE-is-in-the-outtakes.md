@@ -11,7 +11,7 @@ When INSIDE came out, it took the internet by storm. Many of its songs became vi
 
 In fact, it's not even INSIDE I want to talk about, but the outtakes.
 
-In 2022, just as Bo's grip on our mental real estate was starting to loosen, a second special hit the internet, or kind of: the INSIDE outtakes. About a year after INSIDE, Bo released another full hour of content featuring some cut songs and a lot of behind the scenes footage.
+In 2022, just as Bo's grip on our mental real estate was starting to loosen, a second special hit the internet, or kind of: the INSIDE outtakes. About a year after INSIDE, Bo released another full hour of content featuring some cut songs and a lot of behind the scenes footage. We were hooked.
 
 Earlier this year I happened to rewatch both INSIDE and the outtakes, and I've come to the conclusion they are two very different pieces of media for two very different targets. I believe that while INSIDE is aimed at the consumers – the watchers, the enjoyers, the audience –, the outtakes are aimed at the creators.
 
