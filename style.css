@@ -125,6 +125,14 @@ h1 {
     font-style: bold;
 }
 
+h2 {
+    font-size: 1em;
+    margin-bottom: 10px;
+    text-align: left;
+    font-style: bold;
+}
+
+
 .writing-item-bg {
     position: relative;
     background-color: #424242;
