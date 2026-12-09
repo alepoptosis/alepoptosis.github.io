@@ -1,5 +1,5 @@
 ---
-title: about a.v.
+title: about
 layout: default
 ---
 
