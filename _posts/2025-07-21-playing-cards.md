@@ -2,7 +2,7 @@
 layout: post_template
 title: playing cards
 preview: A little over a year ago, I stopped by The Write Stuff, Edinburgh’s only independent stationery shop, during a visit to Stockbridge. On a shelf sat a set of playing cards, a modern spin on the traditional design – a bit pastel, with a fancy blue outline. I thought about buying them, and for whatever reason, didn’t.
-category: musings
+tag: musings
 ---
 
 A little over a year ago, I stopped by [The Write Stuff](https://www.stockbridgeedinburgh.com/the-write-stuff/), Edinburgh’s only independent stationery shop, during a visit to Stockbridge. On a shelf sat a set of playing cards, a modern spin on the traditional design – a bit pastel, with a fancy blue outline. I thought about buying them, and for whatever reason, didn’t.

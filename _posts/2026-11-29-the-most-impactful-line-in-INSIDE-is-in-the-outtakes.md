@@ -2,7 +2,7 @@
 layout: post_template
 title: the most impactful line in INSIDE is in the outtakes
 preview: INSIDE (2021) is the comedy special that Bo Burhnam created entirely by himself while isolating in his home during COVID, and, I believe, a piece of art that will be referenced in the future by art historians as emblematic of the effects of the pandemic on the worldwide cultural landscape. It's also as funny as it is utterly depressing.
-category: musings
+tag: musings
 ---
 
 INSIDE (2021) is the comedy special that Bo Burhnam created entirely by himself while isolating in his home during COVID, and, I believe, a piece of art that will be referenced in the future by art historians as emblematic of the effects of the pandemic on the worldwide cultural landscape. It's also as funny as it is utterly depressing.

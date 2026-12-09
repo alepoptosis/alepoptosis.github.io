@@ -2,7 +2,7 @@
 layout: post_template
 title: i want to write (again)
 preview: Last year I wrote a zine titled "I want to make a zine". [...] This post is a spiritual successor to that.
-category: musings
+tag: musings
 ---
 
 Last year I wrote a zine titled "I want to make a zine". In it, I wonder what changed since I was a teenager, writing into the small hours of the night (school nights, usually), coming up with story ideas left, right and centre (even if they weren't very good) - but mostly about how the boulder of perfectionism now weighs me down, preventing me from finishing even something as simple as an 8-page zine (covers included). The point of the zine was to unblock me, to release the expectations of what my first zine would look like. The theme of not being able to create seemed to be the only topic I could bring myself to talk about.

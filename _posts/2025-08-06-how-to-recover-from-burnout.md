@@ -2,7 +2,7 @@
 layout: post_template
 title: how to recover from burnout
 preview: Go to bed and wake up at around the same time everyday, and get at least eight hours of good sleep. Invest in a memory foam pillow. Invest in a hybrid mattress.
-category: short-fiction
+tag: short-fiction
 ---
 
 Go to bed and wake up at around the same time everyday, and get at least eight hours of good sleep. Invest in a memory foam pillow. Invest in a hybrid mattress.

@@ -10,7 +10,7 @@ title: a.v. writes
         <p>{{ post.preview }}</p>
         <div class="writing-meta">
             <div>{{ post.date | date_to_string: "ordinal", "US" }}</div>
-            <div>{{ post.category }}</div>
+            <div>{{ post.tag }}</div>
         </div>
     </a>
 </div>

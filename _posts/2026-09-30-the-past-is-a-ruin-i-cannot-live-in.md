@@ -2,7 +2,7 @@
 layout: post_template
 title: the past is a ruin i cannot live in
 preview: Animal Crossing has had a weirdly important place in my life.
-category: musings
+tag: musings
 ---
 
 *Content warning: non-descriptive mentions of suicide.*
