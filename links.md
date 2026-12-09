@@ -5,7 +5,7 @@ layout: default
 
 # Some stuff I like
 
-Let's get old school and shout about some stuff online I enjoy that you may not know about
+Let's get old school and shout about some stuff online I enjoy that you may not know about.
 
 ## Websites
 

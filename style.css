@@ -88,10 +88,6 @@ body {
     padding-bottom: 10px;
 }
 
-.content p:first-of-type {
-    padding-top: 10px;
-}
-
 ul {
     padding-left: 2rem;
     padding-bottom: 5px;
