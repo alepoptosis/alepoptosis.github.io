@@ -10,7 +10,7 @@ title: tags
 {% endcapture %}
 {% assign sortedtags = tags | split:' ' | sort %}
 
-<div class="tags-container">
+<!-- <div class="tags-container">
   {% for tag in sortedtags %}
   <div class="tag-bg">
       <a class="tag-block" href="tags/{{ tag }}.html">
@@ -18,4 +18,8 @@ title: tags
       </a>
   </div>
   {% endfor %}
-</div>
+</div> -->
+
+{% for tag in sortedtags %}
+  <a href="tags/{{ tag }}.html">{{ tag }}</a>
+{% endfor %}
