@@ -11,10 +11,9 @@ title: tags
 {% assign sortedtags = tags | split:' ' | sort %}
 
 {% for tag in sortedtags %}
-<a href=>{{ tag }}</a>
 
-<div class="writing-item-bg">
-    <a class="writing-item" href="tags/{{ tag }}.html">
+<div class="tag-bg">
+    <a class="tag-block" href="tags/{{ tag }}.html">
         <h1>{{ tag }}</h1>
     </a>
 </div>

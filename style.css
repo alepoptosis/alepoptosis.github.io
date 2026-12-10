@@ -176,3 +176,34 @@ h2 {
     padding-bottom: 10px;
     padding-top: 5px;
 }
+
+.writing-item-bg {
+    position: relative;
+    background-color: #424242;
+    z-index: 1;
+    margin-bottom: 20px;
+}
+
+.tag-block {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    border: 1px dashed #202020;
+    padding: 10px;
+    position: relative;
+    top: 5px;
+    left: 5px;
+    z-index: 2;
+}
+
+.tag-block:link,
+.tag-block:visited {
+    font-style: none;
+    text-decoration: none;
+}
+
+.tag-block:hover {
+    top: 0px;
+    left: 0px;
+}
