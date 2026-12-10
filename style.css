@@ -177,6 +177,10 @@ h2 {
     padding-top: 5px;
 }
 
+.tags-container {
+    display: inline;
+}
+
 .tag-bg {
     position: relative;
     background-color: #424242;
@@ -206,4 +210,8 @@ h2 {
 .tag-block:hover {
     top: 0px;
     left: 0px;
+}
+
+.tag-block .h1 {
+    margin-bottom: 0px;
 }
